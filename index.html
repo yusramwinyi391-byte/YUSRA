@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Document</title>
+    <style>
+        *{
+            margin: 0px;
+            padding: 0px;
+            font-family: sans-serif;
+            box-sizing: border-box;
+        }
+        body{
+            font-family: Arial, Helvetica, sans-serif;
+            text-align: center;
+            margin-top: 50px;
+        }
+        .card{
+            margin-top: 20px;
+            padding: 15px;
+            border: 1px solid blue;
+            width: 300px;
+            margin-left: auto;
+            width: 90px;
+        }
+        button{
+            padding: 8px;
+            cursor: pointer;
+        }
+        select{
+            padding: 8px;
+        }
+    </style>
+</head>
+<body>
+    <div class="card">
+        <div class="search">
+            <input type="text" placeholder="enter city name">
+        </div>
+    </div>
+    <h1>Live weather</h1>
+    <label for="locationselect">choose area</label>
+        
+    <select id="locationSelect">
+    <option value="-6.16,39.20">Zanzibar</option>
+    <option value="45.42,-75.69">Canada</option>
+    <option value="28.61,77.20">India</option>
+</select>
+
+    <button id="fetchWeatherBtn">Check Weather</button>
+    <hr>
+    <div id="WeatherResult">
+        <p>time Unit :<span id="readingTime">---</span></p>
+        <p>temperature: <span id="temperatureValue">---</span></p>
+        <p>windSpeed : <span id="windValue">---</span></p>
+    </div>
+     <script src="weatherResult.js"></script>
+</body>
+</html>
